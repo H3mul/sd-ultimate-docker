@@ -111,7 +111,7 @@ ENV PATH=${PATH}:/app/scripts
 ENV INSTALL_ROOT=/workspace/apps
 
 # renovate: datasource=github-releases depName=bmaltais/kohya_ss
-ENV KOHYA_VERSION=v27.1.0
+ENV KOHYA_VERSION=v28.0.0
 ENV ENABLE_KOHYA=false
 ENV KOHYA_ROOT="${INSTALL_ROOT}/kohya_ss"
 ENV KOHYA_PORT=3000
